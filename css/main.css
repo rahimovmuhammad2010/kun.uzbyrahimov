@@ -1,0 +1,687 @@
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+}
+
+.header {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-top-left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.header-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.header-top-right {
+    display: flex;
+    gap: 20px;
+}
+
+.search-btn {
+    padding: 10px;
+    opacity: 1;
+    border-radius: 50%;
+    border: none;
+}
+
+.navbar {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    background: #F0F0F0;
+    padding: 0px 50px 0px 0px;
+    box-sizing: border-box;
+}
+
+.hududlar {
+    background: #0C2F75;
+    color: white;
+    padding: 20px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.navbar li {
+    list-style: none;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.nav-line {
+    width: 2px;
+    height: 20px;
+    opacity: 1;
+    border: none;
+    background-color: #585858;
+}
+
+.main {
+    display: flex;
+    gap: 50px;
+    margin-top: 40px;
+    align-items: normal;
+    box-sizing: border-box;
+}
+
+.first-stage {
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    background: #EFF2F8;
+
+}
+
+time {
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    opacity: 0.7;
+}
+
+.first-stage-right {
+    padding: 20px 0px;
+    box-sizing: border-box;
+}
+
+.fsr-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 29px;
+    letter-spacing: 0%;
+    width: 442px;
+    height: 58px;
+    opacity: 1;
+}
+
+.fsr-text {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    width: 442px;
+}
+
+.four-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.big-cil {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 30px 0px;
+    box-sizing: border-box;
+}
+
+.cili-text {
+    width: 268px;
+    height: 40px;
+    opacity: 1;
+}
+
+.editor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.editor-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.circle {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    opacity: 1;
+    border-radius: 50%;
+    border: 4px solid #17206A;
+}
+
+.editor-link {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: #17206A;
+}
+
+.three-cards {
+    display: flex;
+    gap: 30px;
+    box-sizing: border-box;
+    margin-top: 40px;
+}
+
+.three-cards-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    width: 318px;
+    height: 60px;
+    opacity: 1;
+
+}
+
+.three-cards-time {
+    display: block;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin: 5px 0px;
+}
+
+.main-rigth-heading {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.main-rigth-text {
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    width: 319px;
+}
+
+.main-rigth-line {
+    border: 1px solid #CECECE;
+    margin: 0 auto;
+    width: 319px;
+}
+
+.main-right-items {
+    display: inline-block;
+    padding: 15px 0px;
+    box-sizing: border-box;
+}
+
+.ads {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    width: 100%;
+    height: 140px;
+}
+
+.messages {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    box-sizing: border-box;
+    gap: 63px;
+}
+
+.messages-left {
+    margin-top: 16px;
+}
+
+.massage-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 18px;
+    text-align: start;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.ml-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    width: 651px;
+    text-align: start;
+}
+
+.ml-text {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 14px;
+    width: 651px;
+    line-height: 26px;
+    letter-spacing: 0%;
+
+}
+
+.mr-list-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0%;
+    width: 319px;
+}
+
+.mr-list {
+    list-style: none;
+}
+
+.messages-right {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: 0px;
+}
+
+.interview-heading {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 18px;
+    text-align: start;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.inter-top {
+    margin-bottom: 50px;
+}
+
+.interview {
+    background-color: #dfdbdb;
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0px 40px;
+    box-sizing: border-box;
+}
+
+.interview-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.interview-link {
+    width: 91px;
+    height: 17px;
+    opacity: 1;
+    text-decoration: none;
+    color: #17206A;
+    font-weight: 600;
+}
+
+.inter-cards {
+    margin-top: 50px;
+}
+
+.interview-cards {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.inter-cards-item {
+    padding: 20px 3px;
+    box-sizing: border-box;
+    background-color: #CECECE;
+    width: 290px;
+    text-align: center;
+}
+
+.ici-img {
+    width: 263.8270568847656px;
+    height: 165px;
+    opacity: 1;
+    box-shadow: 10px 10px #0C2F75;
+    position: relative;
+    right: 40px;
+    bottom: 40px;
+}
+
+.ici-text {
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 16px;
+    width: 252px;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-align: start;
+}
+.kunuz{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    box-sizing: border-box;
+    gap:40px;
+    margin-top:50px;
+}
+.kunuz-left{
+    background-color: #CECECE;
+    padding:10px 10px;
+}
+.kun-left-img{
+    position: relative;
+    right:20px;
+    bottom:20px;
+box-shadow: 10px 10px white;
+}
+.kunuz-left-hading{
+    font-family: "Montserrat";
+font-weight: 600;
+font-size: 20px;
+line-height: 23px;
+letter-spacing: 0%;
+
+}
+.kunuz-right-card{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    margin-bottom:20px;
+}
+.krc{
+    font-family: "Montserrat";
+font-weight: 600;
+font-size: 18px;
+line-height: 23px;
+letter-spacing: 0%;
+width:445px;
+}
+.maqola-top{
+    margin-bottom: 50px;
+}
+.maqola-text{
+ display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.maqola-link{
+     width: 91px;
+    height: 17px;
+    opacity: 1;
+    text-decoration: none;
+    color: #17206A;
+    font-weight: 600;
+}
+.maqola-heading{
+        font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 18px;
+    text-align: start;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.maqola-cards{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+.maqola-list{
+    padding:10px 20px;
+    box-sizing: border-box;
+    width:450px;
+    text-align: start;
+}
+.maqola-list-item{
+list-style:none;
+}
+.maqola-list-item h6{
+    font-family:" Montserrat";
+font-weight: 700;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+
+}
+.maqola-list-item p{
+font-family: "Montserrat";
+font-weight: 500;
+font-size: 14px;
+line-height: 23px;
+letter-spacing: 0%;
+
+}
+.business-heading{
+font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 18px;
+    text-align: start;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-transform: uppercase;
+}
+.business-text{
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.business-link{
+    width: 91px;
+    height: 17px;
+    opacity: 1;
+    text-decoration: none;
+    color: #17206A;
+    font-weight: 600;
+    display: block;
+    width:200px;
+    text-transform: uppercase;
+}
+.business-cards{
+    display:flex;
+    gap:40px;
+    padding:20px 40px;
+    box-sizing: border-box;
+    background-color: #CECECE;
+}
+.business-card-item{
+    background-color: #F0F0F0;
+    height:350px;
+    text-align: center;
+}
+.business-card-text{
+    font-family: "Montserrat";
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: start;
+padding:20px;
+}
+
+.media-text{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.media-center{
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+.media-heading{
+    display:flex;
+    gap:10px;
+    align-items: center;
+}
+.media-link{
+    text-decoration: none;
+    font-family: "Montserrat";
+font-weight: 600;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+}
+.media-cards{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top:30px;
+}
+.time{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.time time{
+    font-family: "Montserrat";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+color: black;
+}
+.time-text{
+font-family:"Montserrat";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: right;
+color: #304FFF;
+
+}
+.mdi-text{
+    font-family: "Montserrat";
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+letter-spacing: 0%;
+width:311px;
+}
+.banner{
+    display: flex;
+    justify-content: center;
+    gap:50px;
+    align-items: center;
+    background-image:('./images/banner.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+    background-color: #dfdbdb;
+    width:100%;
+height: 265px;
+opacity: 1;
+border-radius: 33px;
+margin:0 auto;
+margin-top:50px;
+}
+.banner-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.bli-heading{
+    font-family: "Montserrat";
+font-weight: 700;
+font-size: 24px;
+line-height: 10px;
+letter-spacing: 0%;
+width: 337px;
+height: 30px;
+opacity: 1;
+color: #1C307A;
+margin:0px;
+}
+.bli-text{
+    font-family: "Montserrat";
+font-weight: 400;
+font-size: 14px;
+line-height: 18px;
+letter-spacing: 0%;
+
+}
+.footer-section{
+    background-color: #17206A;
+    margin-top:100px;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-list{
+    display: flex;
+    gap:20px;
+    list-style:none;
+}
+.ftli-link{
+    text-decoration: none;
+    color: white;
+    font-family: "Montserrat";
+font-weight: 700;
+font-size: 15px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.footer-bottom{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:40px 40px;
+
+}
+.footer-bottom-left{
+    font-family: "Montserrat";
+font-weight: 300;
+font-size: 13px;
+width:1000px;
+line-height: 18px;
+letter-spacing: -0.5%;
+color: white;
+}
+.footer-bottom-icons{
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
